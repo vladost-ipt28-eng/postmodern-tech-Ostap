@@ -1,0 +1,1 @@
+"# Lab 1: My Sort Project### Команди для налаштування:1. git init2. git checkout -b main3. git add README.md4. git commit -m 'Initial commit'5. git remote add origin <URL>6. git push -u origin main --force7. git checkout -b feature/add-sort8. git add .9. git commit -m 'Add logic'10. git push -u origin feature/add-sort" 
