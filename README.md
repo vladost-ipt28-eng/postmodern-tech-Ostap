@@ -1,1 +1,10 @@
-"# Lab 1: My Sort Project### ������� ��� ������㢠���:1. git init2. git checkout -b main3. git add README.md4. git commit -m 'Initial commit'5. git remote add origin <URL>6. git push -u origin main --force7. git checkout -b feature/add-sort8. git add .9. git commit -m 'Add logic'10. git push -u origin feature/add-sort" 
+1. `git init` — ініціалізація.
+2. `git checkout -b main` — створення головної гілки.
+3. `git add README.md` — додавання бази.
+4. `git commit -m "Initial commit"` — фіксація бази.
+5. `git remote add origin <URL>` — підключення до GitHub.
+6. `git push -u origin main` — публікація головної гілки.
+7. `git checkout -b feature/add-sort` — створення гілки для розробки.
+8. `git add .` — додавання коду.
+9. `git commit -m "Add sorting logic"` — фіксація коду.
+10. `git push -u origin feature/add-sort` — публікація коду.
