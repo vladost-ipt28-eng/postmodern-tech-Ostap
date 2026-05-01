@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="my_sort.Tests/my_sort.Tests.csproj" />
+  <Project Path="my_sort/my_sort.csproj" />
+</Solution>
